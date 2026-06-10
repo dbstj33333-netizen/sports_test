@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>시민체육센터</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/font.css">
+    <script src="script/action.js"></script>
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+
+</head>
+<body>
+    <header class="container">
+        <div class="topset">
+            <div class="language_box"><a href="#"><img src="images/ico_top4.png" alt="언어선택">language</a></div>
+            
+            <h1><a href="index.html"><img src="images/logo.png" alt="로고"></a></h1>
+
+            <div class="login_box">
+                <div class="login">
+                    <a href="#"><img src="images/ico_top1.png" alt="로그인">로그인</a>
+                    <a href="#"><img src="images/ico_top2.png" alt="회원가입">회원가입</a>
+                    <a href="#"><img src="images/ico_top3.png" alt="고객의 소리">고객의 소리</a>
+                </div>
+                 <div class="logout">
+                    <a href="#">로그아웃</a>
+                    <a href="#">정보수정</a>
+                    <a href="#">고객의 소리</a>
+                </div>               
+            </div>
+        </div>
+
+        <nav>
+            <ul class="gnb">
+                <li>
+                    <a href="#">센터소개</a>
+                    <ul class="lnb">
+                        <li><a href="#">센터소개</a></li>
+                        <li><a href="#">인사말</a></li>
+                        <li><a href="greeting.html">시설안내</a></li>
+                        <li><a href="#">오시는 길</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">이용안내</a>
+                    <ul class="lnb">
+                        <li><a href="#">이용시간 안내</a></li>
+                        <li><a href="#">이용요금</a></li>
+                        <li><a href="#">이용수칙</a></li>
+                        <li><a href="#">환불/취소 규정</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">프로그램</a>
+                    <ul class="lnb">
+                        <li><a href="#">프로그램 안내</a></li>
+                        <li><a href="#">종목별 프로그램</a></li>
+                        <li><a href="#">강습일정</a></li>
+                        <li><a href="#">신규 프로그램</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">수강신청</a>
+                    <ul class="lnb">
+                        <li><a href="#">신청방법안내</a></li>
+                        <li><a href="#">모집일정</a></li>
+                        <li><a href="#">대기신청</a></li>
+                        <li><a href="#">결제안내</a></li>
+                    </ul>
+                </li>
+                <li>
+                    <a href="#">고객센터</a>
+                    <ul class="lnb">
+                        <li><a href="#">공지사항</a></li>
+                        <li><a href="#">자주 묻는 질문</a></li>
+                        <li><a href="#">1:1 문의</a></li>
+                        <li><a href="#">이용문의 안내</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- <div id="hero">
+        <ul class="slidebox">
+            <li>
+                <img src="images/hero1.png" alt="">
+                        <div class="textbox">
+                            <strong>가벼운 발걸음, <br>넘치는 활력 <br>시민체육센터</strong>
+                            <p>미뤄왔던 건강한 습관, <br>시민체육센터가 끝까지 함께 달립니다.</p>
+                        </div>
+            </li>
+
+            <li>
+                <img src="images/hero2.jpg" alt="">
+                        <div class="textbox2">
+                            <strong>더 건강한 삶, <br>즐거운 체험이 <br>시작되는 곳 </strong>
+                            <p>체계적인 스포츠 커리큘럼을 통해 <br>운동의 즐거움을 경험하세요.</p>
+                        </div>
+            </li>
+        </ul> -->
+
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="images/hero1.png" alt="">
+                    <div class="circle1"><img src="images/circle1.png" alt=""></div>
+                    <div class="circle2"><img src="images/circle2.png" alt=""></div>
+                        <div class="textbox">
+                            <strong>가벼운 발걸음, <br>넘치는 활력 <br>시민체육센터</strong>
+                            <p>미뤄왔던 건강한 습관, <br>시민체육센터가 끝까지 함께 달립니다.</p>
+                        </div>
+                </div>
+
+                <div class="swiper-slide">
+                    <img src="images/hero2.png" alt="">
+                    <div class="circle3"><img src="images/circle3.png" alt=""></div>
+                    <div class="circle4"><img src="images/circle4.png" alt=""></div>
+                        <div class="textbox2">
+                            <strong>더 건강한 삶, <br>즐거운 체험이 <br>시작되는 곳 </strong>
+                            <p>체계적인 스포츠 커리큘럼을 통해 <br>운동의 즐거움을 경험하세요.</p>
+                        </div>
+                </div>
+                </div>
+
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-pagination"></div>
+            </div>
+
+
+    </div>
+
+    <footer></footer>
+
+      <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <!-- Initialize Swiper -->
+  <script>
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 1,
+      spaceBetween: 30,
+      loop: true,
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  </script>
+
+
+<div id="section_box">
+    <section>
+        <div id="section1">
+            <div class="container">
+                <div class="board">
+                    <h3>
+                        <span>센터 공지사항</span>
+                        <a href="#" class="button1"><img src="images/button1.png" alt=""></a>
+                    </h3>
+                    <ul>
+                        <li>
+                            <a href="#">
+                                <div class="closed">휴관</div>
+                                <div class="title">성남센터 4월 휴관 안내</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="closed">휴관</div>
+                                <div class="title">용인센터 4월 휴관 안내</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="apply">접수</div>
+                                <div class="title">4월 자유수영 접수 안내</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="rental">대관</div>
+                                <div class="title">대관 신청 변경 안내</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="notice">공지</div>
+                                <div class="title">셔틀버스 노선 변경 안내</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="rental">대관</div>
+                                <div class="title">수영장 대관 신청 안내</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="notice">공지</div>
+                                <div class="title">수영장 안전요원 구인 안내</div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="board2">
+                    <h3>
+                        <span>강의 모집 공고</span>
+                        <a href="#" class="button2"><img src="images/button2.png" alt=""></a>
+                    </h3>
+                    <ul>
+                        <li>
+                            <a href="#">
+                                <div class="open">모집중</div>
+                                <div class="title">성남센터 4월 수영 강의 신청</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="open">모집중</div>
+                                <div class="title">용인센터 4월 수영 강의 신청</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="end">마감</div>
+                                <div class="title">2분기 헬스장 접수</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="soon">예정</div>
+                                <div class="title">대관 신청 변경 안내</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="end">마감</div>
+                                <div class="title">셔틀버스 노선 변경 안내</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="soon">예정</div>
+                                <div class="title">수영장 대관 신청 안내</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="soon">예정</div>
+                                <div class="title">수영장 안전요원 구인 안내</div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="board">
+                    <h3>
+                        <span>분실물 센터</span>
+                        <a href="#" class="button1"><img src="images/button1.png" alt=""></a>
+                    </h3>
+                    <ul>
+                        <li>
+                            <a href="#">
+                                <div class="notice">공지</div>
+                                <div class="title">[4월 7일] 분실물 안내</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="notice">공지</div>
+                                <div class="title">[4월 6일] 분실물 안내</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="notice">공지</div>
+                                <div class="title">[4월 5일] 분실물 안내</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="notice">공지</div>
+                                <div class="title">[4월 4일] 분실물 안내</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="notice">공지</div>
+                                <div class="title">[4월 3일] 분실물 안내</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="notice">공지</div>
+                                <div class="title">[4월 2일] 분실물 안내</div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="notice">공지</div>
+                                <div class="title">[4월 1일] 분실물 안내</div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="section2">
+                <div class="sec2_circle1"><img src="images/11111.png" alt=""></div>
+                <div class="sec2_circle2"><img src="images/22222.png" alt=""></div>
+                <div class="sec2_circle3"><img src="images/33333.png" alt=""></div>
+            <div class="container">
+
+                <h2>주요 서비스
+                    <span>원하시는 메뉴를 클릭하시면 해당 서비스 페이지로 바로 이동합니다.</span>
+                </h2>
+
+                <ul>
+                    <div class="content">
+                        <li>
+                            <a href="#">
+                                <div class="imgbox"><img src="images/sec2_img1.png" alt="" class="sec2_img1"></div>
+                                <h3>회원가입</h3>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="imgbox"><img src="images/sec2_img2.png" alt="" class="sec2_img1"></div>
+                                <h3>이용안내</h3>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="imgbox"><img src="images/sec2_img3.png" alt="" class="sec2_img1"></div>
+                                <h3>강습신청</h3>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="imgbox"><img src="images/sec2_img4.png" alt="" class="sec2_img1"></div>
+                                <h3>셔틀버스 노선</h3>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="imgbox"><img src="images/sec2_img5.png" alt="" class="sec2_img1"></div>
+                                <h3>일일 입장 안내</h3>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="imgbox"><img src="images/sec2_img6.png" alt="" class="sec2_img1"></div>
+                                <h3>대관 신청</h3>
+                            </a>
+                        </li>
+                    </div>
+                </ul>
+            </div>
+            <div class="bg"></div>
+    </section>
+
+    <!-- 섹션3 지피티로 만듦 -->
+    <section id="section3">
+        <div class="container">
+            <ul class="content">
+
+                <li class="left_box">
+                    <table class="reg_table">
+                        <tr>
+                            <th class="tit1" rowspan="3">회원등록</th>
+                            <td>성남시</td>
+                            <td>매월 10일 ~ 말일</td>
+                        </tr>
+                        <tr>
+                            <td>용인시</td>
+                            <td>매월 15일 ~ 말일</td>
+                        </tr>
+                        <tr>
+                            <td>수원시</td>
+                            <td>매월 24일 ~ 말일</td>
+                        </tr>
+                        <tr>
+                            <th class="tit2" rowspan="2">접수시간</th>
+                            <td>평일</td>
+                            <td>06:00 ~ 21:00</td>
+                        </tr>
+                        <tr>
+                            <td>토요일</td>
+                            <td>09:00 ~ 17:00</td>
+                        </tr>
+                    </table>
+                </li>
+
+                <li class="right_box">
+                    <h3>수영장 수질</h3>
+                    <div class="water_box">
+                        <div class="water_item">
+                            <img src="images/rader1.png" alt="">
+                            <p>수소이온농도<br><span>(5.8 ~ 8.6pH)</span></p>
+                        </div>
+                        <div class="water_item">
+                            <img src="images/rader2.png" alt="">
+                            <p>유리잔류염소<br><span>(0.4 ~ 1.0mg/L)</span></p>
+                        </div>
+                        <div class="water_item">
+                            <img src="images/rader3.png" alt="">
+                            <p>온도<br><span>(26 ~ 30℃)</span></p>
+                        </div>
+                    </div>
+                </li>
+
+            </ul>
+        </div>
+    </section>
+
+
+    <section>
+        <div id="section4">
+            <div class="sec4_circle1"><img src="images/44444.png" alt=""></div>
+            <div class="sec4_circle2"><img src="images/55555.png" alt=""></div>
+            <div class="sec4_circle3"><img src="images/66666.png" alt=""></div>
+            <div class="sec4_wave"><img src="images/wave.png" alt=""></div>
+
+            <div class="container">
+                <h2>운영 프로그램 안내</h2>
+
+                <ul class="content">
+                    <li class="card1">
+                        <a href="#">
+                            <figure><img src="images/swim.png" alt=""></figure>
+                            <div class="textbox">
+                                <h3>수영</h3>
+                                <p>전신 운동으로 <br>체력과 건강을 동시에</p>
+                            </div>
+                        </a>
+                    </li>
+
+                    <li class="card2">
+                        <a href="#">
+                            <div class="textbox">
+                                <h3>요가</h3>
+                                <p>몸과 마음의 균형을 잡는 <br>힐링 프로그램</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="card3">
+                        <a href="#">
+                            <div class="textbox">
+                                <h3>배드민턴</h3>
+                                <p>누구나 즐기는 <br>활력넘치는 스포츠</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="card4">
+                        <a href="#">
+                            <div class="textbox">
+                                <h3>탁구</h3>
+                                <p>남녀노소 쉽게 즐기는 <br>생활 스포츠</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="card5">
+                        <a href="#">
+                            <figure><img src="images/kids.png" alt=""></figure>
+                            <div class="textbox">
+                                <h3>어린이교실</h3>
+                                <p>성장과 체력을 위한 <br>맞춤 프로그램</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="card6">
+                        <a href="#">
+                            <figure><img src="images/p.png" alt=""></figure>
+                            <div class="textbox">
+                                <h3>헬스장</h3>
+                                <p>다양한 기구로 <br>체계적인 운동 가능</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="card7">
+                        <a href="#">
+                            <div class="textbox">
+                                <h3>스피닝</h3>
+                                <p>음악과 함께하는 <br>고강도 유산소운동</p>
+                            </div>
+                        </a>
+                    </li>
+                    <li class="card9">
+                        <a href="#">
+                            <figure><img src="images/heart.png" alt=""></figure>
+                            <div class="textbox">
+                                <h3>시설 전체보기</h3>
+                                <p>다양한 시설을 <br>한눈에 확인하세요</p>
+                            </div>
+                        </a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <div class="container">
+        <div class="footer_box">
+            <div class="footer_logo"><img src="images/foot_logo.png" alt=""></div>
+            <span>(17030) 경기도 용인시 처인구 포곡읍 금어로 000 시민체육센터<br>TEL : 031)123-4567<br>기관명: 00시청<br>사업장 주소: 경기도 용인시 처인구 중부대로 000</span>
+            <ul>
+                <li>
+                    <a href="#">
+                        <p>이용약관</p>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <p>개인정보 처리현황</p>
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <p>고객센터</p>
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

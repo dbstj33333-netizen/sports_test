@@ -1,0 +1,254 @@
+@charset "UTF-8";
+
+/*reset*/
+*{margin: 0; padding: 0;}
+li{list-style: none;}
+a{text-decoration: none; color: #848484;}
+img{vertical-align: top;}  /* 이미지 근처에 쌩뚱맞은 간격 생기지 않도록(inline이 4픽셀의 뜬금없는 간격이 생겼던 것처럼 이미지도 그런 성질을 가짐 */
+/* 위처럼 쓰거나 figure{font-size:0}으로 써도 됨, 얘는 이미지 옆에 글씨 쓰면 영향 받아서 가능하면 위처럼 쓰기 */
+
+body{font-family: 'pretendard', '맑은 고딕', sans-serif;}
+body{background: #FAFAFA;}
+.container{width: 1420px; margin: 0 auto;}
+
+header{}
+header .topset{display: flex; justify-content: space-between;}
+header .topset .language_box{font-size: 16px; margin-top: 40px;}
+header .topset .language_box a{ display: flex; gap: 7px; align-items: center; padding: 9px 20px;}
+
+header .topset h1{text-align: center; position: absolute; left: 50%; top: 20px; transform: translateX(-50%);}
+
+header .topset .login_box{font-size: 16px; margin-top: 40px;}
+header .topset .login_box .login{display: flex; }
+header .topset .login_box .logout{display: none;}
+header .topset .login_box .login a{padding: 9px 25px; display: flex; gap: 7px;}
+
+header nav{margin-top: 103px; }
+header nav .gnb{display: flex;}
+header nav .gnb >li{ font-size: 22px; flex-grow: 1; display: flex; position: relative;}
+
+header nav .gnb > li > a{ flex-grow: 1; text-align: center; color: #1f1f1f; padding: 10px 20px;}
+
+
+
+header nav .gnb li .lnb{position: absolute; z-index: 3; width: 100%; top: 100%; background: #1C81CA; overflow: hidden; height: 0; transition: 0.3s; border-radius: 5px;}
+header nav .gnb li .lnb li{font-size: 18px;}
+header nav .gnb li .lnb li a{color: #fff; padding: 13px 0; display: block; text-align: center;}
+
+
+
+header nav .gnb > li:hover{color: #1c81cA;}
+header nav .gnb li:hover .lnb{height: 200px;}
+header nav .gnb .lnb li a:hover{background: #205982;}
+
+
+
+
+
+
+
+
+#hero{width: 100%; height: 100vh; background-size: cover; position: relative;}
+.hero .slidebox{width: 200%; display: flex;}
+.hero .slidebox li{position: relative;}
+
+.mySwiper .swiper-slide .circle1{position: absolute; left: 50%; top: 13%; margin-left: -730px;}
+.mySwiper .swiper-slide .circle2{position: absolute; left: 50%; top: 35%; margin-left: -330px; opacity: 50%;}
+.mySwiper .textbox{color: #fff; position: absolute; left: 50%; margin-left: -710px; top: 15%;}
+.mySwiper .textbox strong{ font-size: 90px; color: #fff;}
+.mySwiper .textbox p{font-size: 25px; color: #FDFDFD; margin-top: 25px;}
+
+.mySwiper .swiper-slide .circle3{position: absolute; left: 50%; margin-left: 500px; top: 35%;}
+.mySwiper .swiper-slide .circle4{position: absolute; left: 50%; margin-left: 140px; top: 13%;}
+.mySwiper .textbox2{color: #fff; position: absolute; left: 50%; margin-left:180px; top: 15%;}
+.mySwiper .textbox2 strong{ font-size: 90px; color: #fff;}
+.mySwiper .textbox2 p{font-size: 25px; color: #FDFDFD; margin-top: 25px;}
+
+.mySwiper .swiper-pagination-bullet-active{background: white;}
+.mySwiper .swiper-button-next, .mySwiper .swiper-button-prev{color: white;}
+
+
+#section_box .container{ gap: 30px;}
+#section1 .container{display: flex; padding: 140px 0;}
+#section1 .board{flex-grow: 1; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.04);}
+
+#section1 .board h3{font-size: 25px; color: #FDFDFD; padding: 18px 28px 17px; background: #266694; display: flex; align-items: center; gap: 178px;}
+#section1 .board h3 span{flex-grow: 1;}
+#section1 .board h3 ul{}
+#section1 .board ul{padding: 0 30px;}
+#section1 .board ul li{display: flex; border-bottom: 1px solid #eee;}
+#section1 .board ul li a{display: flex; padding: 16px 40px 15px 0px; font-size: 20px; align-items: center;}
+#section1 .board ul li a .info{text-align: center; color: #FDFDFD; background: #205982; border-radius: 3px; padding: 6px 21px;}
+#section1 .board ul li a .title{text-align: center; padding: 0 19px 0 19px; color: #1F1F1F;}
+
+#section1 .board ul li a .closed{text-align: center; color: #FDFDFD; background: #205982; border-radius: 3px; padding: 6px 21px;}
+#section1 .board ul li a .apply{text-align: center; color: #FDFDFD; background: #3990B9; border-radius: 3px; padding: 6px 21px;}
+#section1 .board ul li a .rental{text-align: center; color: #FDFDFD; background: #AFAFAF; border-radius: 3px; padding: 6px 21px;}
+#section1 .board ul li a .notice{text-align: center; color: #656565; background: #E9E9E9; border-radius: 3px; padding: 6px 21px;}
+
+
+#section1 .board2{flex-grow: 1; box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.04);}
+#section1 .board2 h3 {font-size: 25px; color: #FDFDFD; padding: 18px 28px 17px; background: #1C81CA; display: flex; align-items: center; gap: 178px; justify-content: space-between;}
+#section1 .board2 ul{padding: 0 30px;}
+#section1 .board2 ul li{display: flex; border-bottom: 1px solid #eee;}
+#section1 .board2 ul li a{display: flex; padding: 16px 40px 15px 0px; font-size: 20px; align-items: center;}
+#section1 .board2 ul li a .info{text-align: center; color: #FDFDFD; background: #205982; border-radius: 3px; padding: 6px 21px;}
+#section1 .board2 ul li a .open{text-align: center; color: #FDFDFD; background: #3990B9; border-radius: 3px; padding: 6px 13px;}
+#section1 .board2 ul li a .end{text-align: center; color: #656565; background: #E2E2E2; border-radius: 3px; padding: 6px 21px;}
+#section1 .board2 ul li a .soon{text-align: center; color: #FDFDFD; background: #AFAFAF; border-radius: 3px; padding: 6px 21px;}
+#section1 .board2 ul li a .title{text-align: center; padding: 0 19px 0 19px; color: #1F1F1F;} 
+
+
+
+#section2{background: #1C81CA; padding: 140px 0; position: relative;}
+#section2 h2{font-size: 50px; color: #FDFDFD; width: 656px; margin: 0 auto; text-align: center; padding-bottom: 70px;}
+#section2 h2 span{font-size: 25px; color: #FDFDFD; font-weight: 400; display: block; padding-top: 27px;}
+
+#section2 .content{display: flex; flex-wrap: wrap; gap: 30px; }
+#section2 .content li{background: white; border-radius: 10px; position: relative; width: 30%; flex-grow: 1;}
+#section2 .content li a{padding: 50px 0; display: flex; gap: 30px; justify-content: center;}
+
+#section2 .container li a .imgbox{background: #f5f5f5; width: 100px; height: 100px; border-radius: 50%; display: flex; justify-content: center; align-items: center;}
+#section2 .content li a .sec2_img1{}
+
+#section2 .content li a h3{font-size: 30px; color: #1F1F1F; font-weight: 500; width: 180px; display: flex; justify-content: center; align-items: center;}
+
+#section2 .container{position: relative; z-index:3;}
+#section2 .bg{height: 550px; background: #EBEFF3; position: absolute; bottom: 0; width: 100%;}
+
+#section2 .sec2_circle1{position: absolute; top: 0;}
+#section2 .sec2_circle2{position: absolute; top: 0; right: 0;}
+#section2 .sec2_circle3{position: absolute; top: 172px; right: 100px;}
+
+
+
+/* 섹션3 지피티 */
+#section3{padding:140px 0;}
+#section3 .content{display:flex;gap:30px;padding:0;margin:0;list-style:none;}
+#section3 .content li{background:#fff;border:1px solid #2E7BC0;border-radius:10px;position:relative;flex-grow:1;box-sizing:border-box;}
+
+#section3 .content .left_box{overflow:hidden;}
+#section3 .content .right_box{padding:40px 101px;text-align:center;}
+
+#section3 .content .right_box h3{font-size:25px;color:#2E7BC0;font-weight:700;margin-bottom:40px;line-height:1;}
+#section3 .content .right_box .water_box{display:flex;justify-content:center;gap:30px;}
+#section3 .content .right_box .water_item{text-align:center;}
+#section3 .content .right_box .water_item img{display:block;margin:0 auto;}
+#section3 .content .right_box .water_item p{font-size:20px;color:#1F1F1F;line-height:1.4;margin-top:12px;}
+#section3 .content .right_box .water_item p span{font-size:20px;}
+
+.reg_table{width:100%;border-collapse:collapse;table-layout:auto;}
+.reg_table th,.reg_table td{border:1px solid #d9d9d9;text-align:center;color:#333;box-sizing:border-box;line-height:1.2;}
+
+.reg_table th{background:#2F6F9F;color:#fff;font-weight:700;font-size:25px;}
+.reg_table th.tit1{padding:94px 20px;}
+.reg_table th.tit2{padding:43px 20px;}
+
+.reg_table td{font-size:20px;}
+.reg_table td:nth-child(2){padding:24px 68px;white-space:nowrap;}
+.reg_table td:nth-child(3){padding:24px 112px;white-space:nowrap;}
+
+
+
+
+#section4{background: #F4F7FA; position: relative;}
+
+#section4 .sec4_circle1{position: absolute; left: 70px; top: 75px;}
+#section4 .sec4_circle2{position: absolute; left: 41px; top: 294px;}
+#section4 .sec4_circle3{position: absolute; right: 0; bottom: 61px;}
+#section4 .sec4_wave{position: absolute; left: 0; bottom: 50px;}
+
+
+
+
+#section4 .container{position: relative ;z-index: 100; padding: 140px;}
+#section4 h2{font-size: 50px; color: #1f1f1f; width: 369px; margin: 0 auto; text-align: center; margin-bottom: 70px; }
+#section4 .content{display: grid; gap: 30px; grid-template-columns: 1fr 1fr 1fr 1fr; grid-template-rows: 287px 287px 287px;}
+
+#section4 .content .card1 .textbox h3{font-size: 40px; color: #1F1F1F; margin-top: 70px; margin-left: 26px;}
+#section4 .content .card1 .textbox p{font-size: 25px; color: #1F1F1F; margin-top: 27px; margin-left: 26px;}
+
+
+#section4 .content .card2 .textbox h3{font-size: 40px; color: #1F1F1F; margin-top: 70px; margin-left: 26px;}
+#section4 .content .card2 .textbox p{font-size: 25px; color: #1F1F1F; margin-top: 27px; margin-left: 26px;}
+
+#section4 .content .card3 .textbox h3{font-size: 40px; color: #1F1F1F; margin-top: 70px; margin-left: 26px;}
+#section4 .content .card3 .textbox p{font-size: 25px; color: #1F1F1F; margin-top: 27px; margin-left: 26px;}
+
+#section4 .content .card4 .textbox h3{font-size: 40px; color: #1F1F1F; margin-top: 70px; margin-left: 26px;}
+#section4 .content .card4 .textbox p{font-size: 25px; color: #1F1F1F; margin-top: 27px; margin-left: 26px;}
+
+#section4 .content .card5 .textbox h3{font-size: 40px; color: #1F1F1F; margin-top: 70px; margin-left: 26px;}
+#section4 .content .card5 .textbox p{font-size: 25px; color: #1F1F1F; margin-top: 27px; margin-left: 26px;}
+
+#section4 .content .card6 .textbox h3{font-size: 40px; color: #1F1F1F; margin-top: 70px; margin-left: 26px;}
+#section4 .content .card6 .textbox p{font-size: 25px; color: #1F1F1F; margin-top: 27px; margin-left: 26px;}
+
+#section4 .content .card7 .textbox h3{font-size: 40px; color: #1F1F1F; margin-top: 70px; margin-left: 26px;}
+#section4 .content .card7 .textbox p{font-size: 25px; color: #1F1F1F; margin-top: 27px; margin-left: 26px;}
+
+#section4 .content .card9 .textbox h3{font-size: 40px; color: #1F1F1F; margin-top: 70px; margin-left: 26px;}
+#section4 .content .card9 .textbox p{font-size: 25px; color: #1F1F1F; margin-top: 27px; margin-left: 26px;}
+
+#section4 .content li{background: #ffffff;}
+#section4 .content li.card1{grid-row: 1/3;}
+#section4 .content li.card5{grid-row: 2/4;}
+#section4 .content li.card6{grid-row: 1/3;}
+#section4 .content li.card9{grid-row: 2/4;}
+
+
+
+
+footer{background: #207FC2;  }
+footer .container{margin-top: 140px;  width: 100%; height: 458px; display: flex;}
+footer .container .footer_logo{display: flex; align-items: center; }
+footer .container span{display: flex; align-items: center; }
+footer .container .footer_box{display: flex; gap: 81px;  align-items: center; margin: 0 auto; }
+footer .container span{color: #fff;}
+footer .container .footer_box ul{display: flex; margin-left: 250px;}
+footer .container li{ margin: 0 40px; }
+footer .container li p{color: #fff;}
+
+
+
+
+/* subpage style */
+
+/* greeting */
+
+
+
+#hero_sub{width: 100%; height: 296px; display: flex; position: relative;}
+#hero_sub h2{font-size: 50px; color: #FDFDFD; margin: 0 auto; text-align: center; width: 656px; position: absolute; top: 118px; left: 50% ; transform:translateX(-50%);}
+
+
+#section_box_sub nav{background: #EBEFF3; height: 94px;}
+#section_box_sub nav ul{display: flex; gap: 136px; justify-content: center;}
+#section_box_sub nav ul li{padding: 35px 0;}
+#section_box_sub nav ul li a{font-size: 20px; color: #1f1f1f;}
+#section_box_sub nav ul .now a{font-size: 20px; color: #207FC2;}
+
+
+.content_sub{ padding-top: 140px; position: relative;}
+.content_sub h3{margin-bottom: 70px;}
+.content_sub h3 strong{font-size: 50px; font-weight: bold;}
+
+.content_sub .sub_circle{position: absolute; top: 14%; transform: translateX(-40%);}
+
+
+.content_sub .content_box{display: flex; gap: 30px;}
+
+
+.content_sub .content_box .box{background: #fff; width: 574px; height: 544px; border-radius:0 20px 20px 0; padding: 85px 37px; box-sizing: border-box;}
+/* brrr 한쪽만 넣는 방법? =>시계방향으로 하나씩 쓰면 됨
+   흰 배경을 피그마 값(574x544)을 넣었는데 높이가 안맞음, 패딩때문인 것 같은데 이럴 땐 어케해야하는지 => box-sizing: border-box 쓰면 됨, 패딩때문에 밀리는거 없애는 효과*/
+.content_sub .content_box .box strong{font-size: 40px; font-weight: bold;}
+
+
+
+.content_sub .content_box .box ul{margin-top: 40px;}
+.content_sub .content_box .box ul li{display: flex; gap: 25px; padding-bottom: 25px;}
+.content_sub .content_box .box ul .more{gap: 49px;}
+.content_sub .content_box .box ul li span{font-size: 22px; font-weight: bold;}
+.content_sub .content_box .box ul li p{font-size: 22px; color: #666666;}
+
